@@ -1,4 +1,5 @@
-## Brief
+
+Text explaining what it is
 
 ### Stakeholders
 
