@@ -1,4 +1,3 @@
-# Name of Project
 ## Brief
 
 ### Stakeholders
