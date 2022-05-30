@@ -11,7 +11,7 @@ the program I will be designing will need to have a way to store the many books 
 ### Data inputs
 * 
 ### Data outputs
-* 
+* date needed to be returned
 ### Data Storage
 * 
 ### GUI
