@@ -9,11 +9,11 @@ Mrs Julianne McLeod
 ### Purpose
 the program I will be designing will need to have a way to store the many books in our library. There will need to be a way to have all of the data about the individual books like (Author, Title, and MHC Barcode). It would need to record what is on the spine of the books like the organizational number (where it is located, fiction, nonfiction). Who is borrowing the book and how many books that individual has taken out (each student has their own number they've been allocated) and their name, manaaki, and year level. The program would also need to store the ISBN N°.
 ### Data inputs
-
+* 
 ### Data outputs
-
+* 
 ### Data Storage
-
+* 
 ### GUI
 
 
