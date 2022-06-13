@@ -26,4 +26,4 @@ program.
 * how well you synthesise information from the planning, testing and trialling of components to develop a high-quality response to the task (e.g. well-structured, logical, flexible, robust and comprehensively tested program)
 * discuss how this information assisted in the development of a high-quality outcome.
 
-This Project is due Friday 12 August 2022
+This Project is due **Friday 12 August 2022**
