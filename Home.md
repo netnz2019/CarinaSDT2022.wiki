@@ -1,8 +1,5 @@
-# Carina DT Project
 
-
-
-## Internal - DGT Project [Assesment](https://github.com/netnz2019/project2022/files/8477221/DTHM_3_7A_3_8A_dec18_2022.pdf)
+# _Carina_ | Internal - DGT Project [Assesment](https://github.com/netnz2019/project2022/files/8477221/DTHM_3_7A_3_8A_dec18_2022.pdf)
 ╔═══*.·:·.☽✧    ✦    ✧☾.·:·.*═══╗
 
 **Achievement standards:** 91906 and 91907
