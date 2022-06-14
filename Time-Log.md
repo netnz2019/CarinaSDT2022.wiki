@@ -1,6 +1,7 @@
 ## Date 15/06/2022
-meeting with Trevor:
-on the teaching 2022 GitHub page
+**meeting with Trevor:**
+
+_on the [teaching2022](https://github.com/tstorrnetnz/teaching2022) GitHub page_
 - The pens repl project [Github page](https://github.com/tstorrnetnz/teaching2022/wiki/Files:---reading-and-writing-to-files) has stuff on it that could help / stuff I could base it on
 - I can make a books class and a people class
 - Intertwining the two classes with book ISBN No being with the person and vice versa
