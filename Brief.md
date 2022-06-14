@@ -2,7 +2,9 @@
 This program would be about our library at MHC for our librarian as a way to keep track of all the books and all the students who have taken out books. it would also have all of the information of each student and the info about the books that are currently in the library, what books have been taken out, which need to be returned, how many books a student has taken out, and a nice design so the program makes sense and looks appealing, and is easy to use.
 
 ### Stakeholders
-Mrs Julianne McLeod
+**Mrs Julianne McLeod**
+
+_who is our Librarian for **MHC Library**_
 ### Requested
 [[https://user-images.githubusercontent.com/104952542/170392293-d0cafdde-2794-4736-9bf5-4237bcbff410.jpg|width=300px]]
 
@@ -15,8 +17,8 @@ the program I will be designing will need to have a way to store the many books 
 * date needed to be returned
 * how many books the student has
 ### Data Storage
-* what books have been taken out
-* what books are currently available
+* What books have been taken out
+* What books are currently available
 ### GUI
 Rough ideas for a main page and a student access page for their phones
 
