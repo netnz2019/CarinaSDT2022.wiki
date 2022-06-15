@@ -4,8 +4,7 @@ This program would be about our library at MHC for our librarian as a way to kee
 
 ༓☾∘∙•⋅⋅⋅•⋅⋅⊰⋅•⋅⋅•⋅⋅•⋅⋅•⋅⋅•⋅⋅•⋅⊰⋅•⋅⋅•⋅⋅•⋅⋅•⋅∙∘☽༓☾∘∙•⋅⋅⋅•⋅⋅⊰⋅•⋅⋅•⋅⋅•⋅⋅•⋅⋅•⋅⋅•⋅⊰⋅•⋅⋅•⋅⋅•⋅⋅•⋅∙∘☽༓☾∘∙•⋅⋅⋅•⋅⋅⊰⋅•⋅⋅•⋅⋅•⋅⋅•⋅⋅•⋅⋅•⋅⊰⋅•⋅⋅•⋅⋅•⋅⋅•⋅∙∘☽༓
 ### Stakeholders
-**Mrs Julianne McLeod**
-
+My Stakeholder is **Mrs Julianne McLeod**
 _who is our Librarian for **MHC Library**_
 ### Requested
 [[https://user-images.githubusercontent.com/104952542/170392293-d0cafdde-2794-4736-9bf5-4237bcbff410.jpg|width=300px]]
