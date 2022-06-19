@@ -1,5 +1,5 @@
 ## Date 15/06/2022
-**meeting with Trevor:**
+**Meeting with Trevor:**
 
 _on the [teaching2022](https://github.com/tstorrnetnz/teaching2022) GitHub page_
 - The pens repl project [Github page](https://github.com/tstorrnetnz/teaching2022/wiki/Files:---reading-and-writing-to-files) has stuff on it that could help / stuff I could base it on
