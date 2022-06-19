@@ -8,4 +8,5 @@ _on the [teaching2022](https://github.com/tstorrnetnz/teaching2022) GitHub page_
 - To focus on the base of the program instead of focusing on the GUI
 
 
-## Date
+## Date 17/06/2022
+started working on adapting the _pens_ example into a library management type system...
