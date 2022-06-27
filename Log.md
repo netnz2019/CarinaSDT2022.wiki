@@ -4,8 +4,7 @@
 
 ## Stakeholder Feedback/Meeting
 ### **Date**
-This was my first meeting with my stakeholder (our librarian). As this was our first meeting they gave me what was required for the program, for example, Information about the book (how to identify it), a way to know who has the book, where the book is located in the library, how many books a person has as of now, etc. 
-
+This was my first meeting with my stakeholder (our librarian). As this was our first meeting they gave me what they wanted in the program. they wanted a way to get the ISBN No on there as a way to easily get the individual book information like the Author, Title, and MHC Barcode. also a way to record whats on the spine like the Organizational Number (Where it is physically), and if its Fiction or Non-Fiction. Who is borrowing the book and how many books does that particular individual has out. each student has their own student number they've been allocated. it would need to record their Name, Mannaki, and Yr Level.
 
 ## Feedback/Advice from teacher
 ### **Date** _15/06/2022_
@@ -21,8 +20,17 @@ _on the [teaching2022](https://github.com/tstorrnetnz/teaching2022) GitHub page_
 ### **Date** _27/06/2022_
 **Meeting With Trevor:**
 
-_Quick Notes:_ date of birth, last name first name, lend books, look at a person and see what books they have, vice versa, thing that goes lend, two records ( one is in a book, id number) and vice versa, person class an ArrayList id number of the books, book id number, one field whos got the book at the moment, boolean field in the book if its lent out or not. get it so I know who has a book, which book they've got. third class,do something to lend the books, see which people has got it. read from a text file, make it so you can edit it.
+_Quick Notes:_ date of birth, last name first name, lend books, look at a person and see what books they have, vice versa, a thing that goes lend, two records ( one is in a book, id number) and vice versa, person class an ArrayList id number of the books, book id number, one field whos got the book at the moment, boolean field in the book if its lent out or not. get it so I know who has a book, which book they've got. third class, do something to lend the books, see which people has got it. read from a text file, and make it so you can edit it.
 
+- For the people class I also have to include things like their Date of Birth, Last Name and First Name
+- A way to Lend Books, look at a person and see what books they have, and vice versa
+- Possibly a thing that goes lend (like a button perhaps)
+- two records (one is in a book, id number) and vice versa
+- in the Person Class an [Arraylist](https://github.com/tstorrnetnz/teaching2022/wiki/Arrays-&-Arraylists) of id numbers for the books
+- One field for who has the book at the moment (Boolean - if it is lent out or not)
+- to Get it so I know who has a book and which book they've got
+- Possibly a third class which does something to lend the books, see who has it, etc
+- also add a read from a text file (make it so you can edit it)
 
 
 ## Trialling/Improvements
