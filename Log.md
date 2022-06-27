@@ -3,7 +3,10 @@
 
 
 ## Stakeholder Feedback/Meeting
-N/A
+### **Date**
+This was my first meeting with my stakeholder (our librarian). As this was our first meeting they gave me what was required for the program, for example, Information about the book (how to identify it), a way to know who has the book, where the book is located in the library, how many books a person has as of now, etc. 
+
+
 ## Feedback/Advice from teacher
 ### **Date** _15/06/2022_
 
@@ -28,3 +31,21 @@ N/A
 N/A
 ## Bug Fixes
 N/A
+## Regular work updates
+### **Date** _17/06/2022_
+started working on adapting the _pens_ example into a library management type system
+
+### **Date** _20/06/2022_
+I worked on my books class today and was unsure of how many details to put in so I added a TBA and NA string for when I decided what to exchange them with. I also worked on my people class, where I have the student name, mannaki, and student N°. I also added a TBA and Na string for if when I needed to add more later on.
+
+_A snippet of the Books Class code I've been working on_
+
+[[https://user-images.githubusercontent.com/104952542/174544236-5c583e2b-153d-44ad-90f4-d8ed09468f9d.png|width=500px]]
+
+
+### **Date** _23/06/2022_
+I worked more on my main class today
+
+_A snip of what I worked on_
+
+[[https://user-images.githubusercontent.com/104952542/175142190-81aa3f67-5e19-4813-a844-4dc4f61f9d19.png|width=500px]]
