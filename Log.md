@@ -41,7 +41,7 @@ N/A
 N/A
 ## Regular work updates
 ### **Date** _17/06/2022_
-started working on adapting the _pens_ example into a library management type system
+I started working on adapting the _pens_ example into a library management type system. I didnt do that much as today was a pretty busy day for me already.
 
 ### **Date** _20/06/2022_
 I worked on my books class today and was unsure of how many details to put in so I added a TBA and NA string for when I decided what to exchange them with. I also worked on my people class, where I have the student name, mannaki, and student N°. I also added a TBA and Na string for if when I needed to add more later on.
@@ -52,8 +52,17 @@ _A snippet of the Books Class code I've been working on_
 
 
 ### **Date** _23/06/2022_
-I worked more on my main class today
+Today I worked on my main class. it looked at your 'pens' example aswell as my 'cats' example. it was pretty easy to translate it into my Library program as I only had to copy down and replace some of the code.
 
 _A snip of what I worked on_
 
 [[https://user-images.githubusercontent.com/104952542/175142190-81aa3f67-5e19-4813-a844-4dc4f61f9d19.png|width=500px]]
+
+
+### Date _28/06/2022_
+Here I started working on putting a menu in and utilizing the sterilization technique for reading and writing to files. I had a little hiccup as a got sick and was stuck with bedrest for the following days and couldn't really do much in terms of work. So far I haven't had any major errors in my data only little ones like spelling mistakes or forgetting to put ";" at the end of each line.
+
+[[https://user-images.githubusercontent.com/104952542/177061221-48e7ac18-2dc8-4c80-9c9c-2d6fa88b91dd.png|width=400px]]
+
+### Date _03/07/2022_
+here I started working on the boolean data type that has one of two possible values for example "true" and "false". this was for determining if a current book has been issued or not and with which person it is, as well as having a way to know what books a person has out. so a vice versa situation. i also went through and replaced some strings so it would instead read firstname, lastname, dateofbirth, studentno, and manaaki.
