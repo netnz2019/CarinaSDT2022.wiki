@@ -20,7 +20,7 @@ _on the [teaching2022](https://github.com/tstorrnetnz/teaching2022) GitHub page_
 ### **Date** _27/06/2022_
 **Meeting With Trevor:**
 
-_Quick Notes:_ date of birth, last name first name, lend books, look at a person and see what books they have, vice versa, a thing that goes lend, two records ( one is in a book, id number) and vice versa, person class an ArrayList id number of the books, book id number, one field whos got the book at the moment, boolean field in the book if its lent out or not. get it so I know who has a book, which book they've got. third class, do something to lend the books, see which people has got it. read from a text file, and make it so you can edit it.
+_Quick Notes:_ date of birth, last name first name, lend books, look at a person and see what books they have, vice versa, a thing that goes lend, two records ( one is in a book, id number) and vice versa, person class an ArrayList id number of the books, book id number, one field whos got the book at the moment, boolean field in the book if its lent out or not. get it so I know who has a book, which book they've got. third class, do something to lend the books, see which people have got them. read from a text file, and make it so you can edit it.
 
 - For the people class I also have to include things like their Date of Birth, Last Name and First Name
 - A way to Lend Books, look at a person and see what books they have, and vice versa
@@ -32,6 +32,23 @@ _Quick Notes:_ date of birth, last name first name, lend books, look at a person
 - Possibly a third class which does something to lend the books, see who has it, etc
 - also add a read from a text file (make it so you can edit it)
 
+## Relevant Implications
+
+**functionality** -
+Functionality refers to whether a design works and helps the users meet their goals and needs. When a design is highly functional, it does what it's expected to do and does it well. A functional design assures that every part of a device works with the least effects on other parts. As a method, it's used to look at any given system from a functional point of view, making it easier to modify, study or reuse.
+
+* 
+
+**aesthetics** - 
+Aesthetics is also associated with affect, our mood, emotion, and feeling. It is this perception and affective/emotional connection that make aesthetic concerns that much more important. Aesthetics essentially act as the bridge between a product and the user's emotions and feelings. Aesthetic design matters not only to make the first impression, but also to keep strengthening the bond with the user.
+
+* aesthetics make a product look good, and having it look good makes someone want to use it for longer
+* good looking code also makes it easier to read and see where you're at.
+
+**end-user considerations** - 
+An end-user is a person or other entity that consumes or makes use of the goods or services produced by businesses. End-user development is important because it helps ensure that programs are actually used by the people who need them. It also helps ensure that those programs are easy to use and meet the needs of the end-users.
+
+* 
 
 ## Trialling/Improvements
 N/A
@@ -41,10 +58,10 @@ N/A
 N/A
 ## Regular work updates
 ### **Date** _17/06/2022_
-I started working on adapting the _pens_ example into a library management type system. I didnt do that much as today was a pretty busy day for me already.
+I started working on adapting the _pens_ example into a library management type system. I didn't do that much as today was a pretty busy day for me already.
 
 ### **Date** _20/06/2022_
-I worked on my books class today and was unsure of how many details to put in so I added a TBA and NA string for when I decided what to exchange them with. I also worked on my people class, where I have the student name, mannaki, and student N°. I also added a TBA and Na string for if when I needed to add more later on.
+I worked on my books class today and was unsure of how many details to put in so I added a TBA and NA string for when I decided what to exchange them with. I also worked on my people class, where I have the student name, manaaki, and student N°. I also added a TBA and Na string for if when I needed to add more later on.
 
 _A snippet of the Books Class code I've been working on_
 
@@ -52,7 +69,7 @@ _A snippet of the Books Class code I've been working on_
 
 
 ### **Date** _23/06/2022_
-Today I worked on my main class. it looked at your 'pens' example aswell as my 'cats' example. it was pretty easy to translate it into my Library program as I only had to copy down and replace some of the code.
+Today I worked on my main class. it looked at your 'pens' example as well as my 'cats' example. it was pretty easy to translate it into my Library program as I only had to copy down and replace some of the code.
 
 _A snip of what I worked on_
 
@@ -60,7 +77,7 @@ _A snip of what I worked on_
 
 
 ### Date _28/06/2022_
-Here I started working on putting a menu in and utilizing the sterilization technique for reading and writing to files. I had a little hiccup as a got sick and was stuck with bedrest for the following days and couldn't really do much in terms of work. So far I haven't had any major errors in my data only little ones like spelling mistakes or forgetting to put ";" at the end of each line.
+Here I started working on putting a menu in and utilizing the sterilization technique for reading and writing to files. I had a little hiccup as a got sick and was stuck with bed rest for the following days and couldn't really do much in terms of work. So far I haven't had any major errors in my data only little ones like spelling mistakes or forgetting to put ";" at the end of each line.
 
 [[https://user-images.githubusercontent.com/104952542/177061221-48e7ac18-2dc8-4c80-9c9c-2d6fa88b91dd.png|width=400px]]
 
