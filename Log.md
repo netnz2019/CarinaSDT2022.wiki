@@ -32,7 +32,7 @@ _Quick Notes:_ date of birth, last name first name, lend books, look at a person
 - Possibly a third class which does something to lend the books, see who has it, etc
 - also add a read from a text file (make it so you can edit it)
 
-### Date 07/072022
+### Date _07/07/2022_
 _Quick Notes:_ what the class does, boundary testing - has to allow for incorrect testing, what's the minimum length of a book of an author and mx, where am I going to do this boundary testing...
 
 
