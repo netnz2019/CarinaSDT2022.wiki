@@ -87,3 +87,4 @@ Here I started working on putting a menu in and utilizing the sterilization tech
 
 ### Date _03/07/2022_
 here I started working on the boolean data type that has one of two possible values for example "true" and "false". this was for determining if a current book has been issued or not and with which person it is, as well as having a way to know what books a person has out. so a vice versa situation. I also went through and replaced some strings so it would instead read firstname, lastname, dateofbirth, studentno, and manaaki.
+
