@@ -95,7 +95,7 @@ I instead added an extra class for lending the books and vice versa code so it w
 I started working a bit on the GUI for my program. the NetBeans design function is a little confusing still but I'm starting to get it.
 
 ### Date _24/07/2022_
-all of my coding was saved to my PC's cloud so I thought it would be fine before I reset my computer as everything looked in order before I did. but when I tried opening it, it was unloadable and because I didn't think to put it on GitHub before I completely wiped my computer I had to restart work on my code from what was previously on my GitHub code. I got rid of the original files as when I tried loading the individual code nothing came up. I am a little bummed but I could probably catch up if I work hard.
+all of my coding was saved to my PC's onedrive so I thought it would be fine before I reset my computer as everything looked in order before I did. but when I tried opening it, it was unloadable and because I didn't think to put it on GitHub before I completely wiped my computer I had to restart work on my code from what was previously left on my GitHub code. I got rid of the original files as when I tried loading the individual code nothing came up. I am a little bummed but I could probably catch up if I work hard since I've done most of the code now before.
 
 ### Date _25/07/2022_
 
