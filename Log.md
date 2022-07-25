@@ -88,6 +88,9 @@ Here I started working on putting a menu in and utilizing the sterilization tech
 ### Date _03/07/2022_
 here I started working on the boolean data type that has one of two possible values for example "true" and "false". this was for determining if a current book has been issued or not and with which person it is, as well as having a way to know what books a person has out. so a vice versa situation. I also went through and replaced some strings so it would instead read firstname, lastname, dateofbirth, studentno, and manaaki.
 
+### Date _04/07/2022_
+I have replaced the ISBN N° for the personal school number given for each book, as the ISBN was originally a way to get the required information to store the book. I am continuing to work on the information transfer bit of code.
+
 ### Date _06/07/2022_
 I instead added an extra class for lending the books and vice versa code so it wouldn't be in my main class ad would be easier accessible. I've also been busy with adding a read from a text file so it would be able to keep track of all books and people who are interested in borrowing them.
 
@@ -95,7 +98,7 @@ I instead added an extra class for lending the books and vice versa code so it w
 I started working a bit on the GUI for my program. the NetBeans design function is a little confusing still but I'm starting to get it.
 
 ### Date _24/07/2022_
-all of my coding was saved to my PC's one drive so I thought it would be fine before I reset my computer as everything looked in order before I did. but when I tried opening it, it was unloadable and because I didn't think to put it on GitHub before I completely wiped my computer I had to restart work on my code from what was previously left on my GitHub code. I got rid of the original files as when I tried loading the individual code nothing came up. I am a little bummed but I could probably catch up if I work hard since I've done most of the code now before.
+All of my coding was saved to my PC's one drive so I thought it would be fine before I reset my computer as everything looked in order before I did. but when I tried opening it, it was unloadable and the files that were loadable had nothing in them. Because I didn't think to put it on GitHub before I completely wiped my computer I had to restart work on my code from what was previously left on my GitHub code. I got rid of the original files as when I tried loading the individual code nothing came up. I am a little bummed but I could probably catch up if I work hard since I've done most of the code now before.
 
 ### Date _25/07/2022_
 
