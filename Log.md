@@ -105,7 +105,14 @@ All of my coding was saved to my PC's one drive so I thought it would be fine be
 
 
 
-### Date _00/08/2022_
+### Date _29/08/2022_
+i cam across a small error while typing out my code and i was confused to what the error was since everything looked fine.
+
+[[https://user-images.githubusercontent.com/104952542/181642710-a46167a8-fadc-45fa-8b2d-d261d949ef75.png|width=500px]]
+
+though it was just a small capitalization error
+
+[[https://user-images.githubusercontent.com/104952542/181642858-fe8b422f-61c3-4657-800f-200c1d27abf4.png|width=100px]]
 
 ### Date _00/08/2022_
 
