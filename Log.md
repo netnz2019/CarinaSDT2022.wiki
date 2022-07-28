@@ -100,7 +100,10 @@ I started working a bit on the GUI for my program. the NetBeans design function 
 ### Date _24/07/2022_
 All of my coding was saved to my PC's one drive so I thought it would be fine before I reset my computer as everything looked in order before I did. but when I tried opening it, it was unloadable and the files that were loadable had nothing in them. Because I didn't think to put it on GitHub before I completely wiped my computer I had to restart work on my code from what was previously left on my GitHub code. I got rid of the original files as when I tried loading the individual code nothing came up. I am a little bummed but I could probably catch up if I work hard since I've done most of the code now before.
 
-### Date _00/07/2022_
+### Date _26/07/2022_
+[[https://user-images.githubusercontent.com/104952542/181640079-7a86c36e-50c4-4684-89b0-9bde21de7297.png|width=500px]]
+
+
 
 ### Date _00/08/2022_
 
