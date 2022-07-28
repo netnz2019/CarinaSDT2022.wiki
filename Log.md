@@ -3,7 +3,7 @@
 
 
 ## Stakeholder Feedback/Meeting
-### **Date**
+### **First Initial Meeting with Stakeholder**
 This was my first meeting with my stakeholder (our librarian). As this was our first meeting they gave me what they wanted in the program. they wanted a way to get the ISBN No on there as a way to easily get the individual book information like the Author, Title, and MHC Barcode. Also, a way to record what's on the spine like the Organizational Number (Where it is physically), and if it's Fiction or Non-Fiction. Who is borrowing the book and how many books does that particular individual have out. each student has their own student number they've been allocated. it would need to record their Name, Mannaki, and Yr Level.
 
 ## Feedback/Advice from a teacher
