@@ -98,21 +98,20 @@ I instead added an extra class for lending the books and vice versa code so it w
 I started working a bit on the GUI for my program. the NetBeans design function is a little confusing still but I'm starting to get it.
 
 ### Date _24/07/2022_
-All of my coding was saved to my PC's one drive so I thought it would be fine before I reset my computer as everything looked in order before I did. but when I tried opening it, it was unloadable and the files that were loadable had nothing in them. Because I didn't think to put it on GitHub before I completely wiped my computer I had to restart work on my code from what was previously left on my GitHub code. I got rid of the original files as when I tried loading the individual code nothing came up. I am a little bummed but I could probably catch up if I work hard since I've done most of the code now before.
+All of my code was saved to my PC's one drive so I thought it would be fine before I reset my computer as everything looked in order before I did. but when I tried opening it, it was unloadable and the files that were loadable had nothing in them. Because I didn't think to put it on GitHub before I completely wiped my computer I had to restart work on my code from what was previously left on my GitHub code. I got rid of the original files as when I tried loading the individual code nothing came up. I am a little bummed but I could probably catch up if I work hard since I've done most of the code now before.
 
 ### Date _26/07/2022_
+I worked some more on the program and added some made-up books to start off the program, ill need to add some made-up people as well and then I should be able to have a quicker start to get the base of my program finished. I am currently only focusing on the code part of the program and will do the GUI when I'm mostly finished with the program. I am currently working off of a small checklist to work more efficiently through the program.
+
 [[https://user-images.githubusercontent.com/104952542/181640079-7a86c36e-50c4-4684-89b0-9bde21de7297.png|width=500px]]
+
+↑ Above I have taken a screenshot of the made-up books and their information.
+
+↓ Here is the Screenshot of the Checklist As well as the progress thingy.
 
 
 
 ### Date _29/08/2022_
-i cam across a small error while typing out my code and i was confused to what the error was since everything looked fine.
-
-[[https://user-images.githubusercontent.com/104952542/181642710-a46167a8-fadc-45fa-8b2d-d261d949ef75.png|width=500px]]
-
-though it was just a small capitalization error
-
-[[https://user-images.githubusercontent.com/104952542/181642858-fe8b422f-61c3-4657-800f-200c1d27abf4.png|width=100px]]
 
 ### Date _00/08/2022_
 
