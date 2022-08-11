@@ -109,9 +109,13 @@ I worked some more on the program and added some made-up books to start off the 
 
 ↓ Here is the Screenshot of the Checklist As well as the progress thingy.
 
+[[https://user-images.githubusercontent.com/104952542/184248175-e3a96146-049c-4929-839c-3044b2cacda8.png|width=800px]]
+
+I've started working on storing the students into the program as well as the books, though the program resets the number of students and books every time I load the program anew, ill have to work on storing them permanently.
 
 
 ### Date _29/08/2022_
+I started work on seeing what person has what book though currently you can only see who has the book when you're returning the book.
 
 ### Date _00/08/2022_
 
