@@ -114,8 +114,19 @@ I worked some more on the program and added some made-up books to start off the 
 I've started working on storing the students into the program as well as the books, though the program resets the number of students and books every time I load the program anew, ill have to work on storing them permanently.
 
 
-### Date _29/08/2022_
+### Date _29/07/2022_
 I started work on seeing what person has what book though currently you can only see who has the book when you're returning the book.
+
+### Date _06/08/2022_
+
+
+### Date _12/08/2022_
+here I have started working on the GUI of my program. 
+
+### Date _00/08/2022_
+
+
+### Date _00/08/2022_
 
 ### Date _00/08/2022_
 
