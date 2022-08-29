@@ -116,7 +116,12 @@ I've started working on storing the students into the program as well as the boo
 
 
 ### Date _29/07/2022_
-I started work on seeing what person has what book though currently you can only see who has the book when you're returning the book. 
+I started work on seeing what person has what book though currently I made it so you can only see who has the book when you're returning the book. as seen in my example below, you can see that I entered the student registration number, and it shows what books this student has out.
+
+[[https://user-images.githubusercontent.com/104952542/187304876-b926b37f-a7b5-4d67-be7f-51ca5e543817.png|width=500px]]
+
+I currently have it so that there is more than one type of book...
+
 
 ### Date _06/08/2022_
 The 
@@ -126,13 +131,13 @@ here I have started working on the GUI of my program through Netbeans. I have re
 
 [[https://user-images.githubusercontent.com/104952542/187099725-2ae738c9-763b-4645-bc85-8935d57ff166.png|width=300px]]
 
-which is still rather simple but I have decided to redraw my GUI idea so now it roughly looks like this:
+which is still relatively simple but I have decided to redraw my GUI idea so now it roughly looks like this:
 
 [[https://user-images.githubusercontent.com/104952542/187100354-3b825195-3764-4505-a719-1bb2ed81acdd.png|height=150px]]
 [[https://user-images.githubusercontent.com/104952542/187100378-5b26ce0e-5814-420b-808d-d8ec42e1896a.png|height=150px]]
 [[https://user-images.githubusercontent.com/104952542/187100393-716eac4b-8a0c-449b-8e15-90df0dc96c2c.png|height=150px]]
 
-with the first one being my idea for a homepage, where it has buttons on the bottom for all of them to navigate between tabs. and on the homepage, there will be buttons like return book and lend book and I might add some others. on the books page, the books would either be organized by type, alphabetical, or by issued school number. and the last image is of the people who lend books, it would be organized by year level and would either have their names or a picture of them and their names. the one not coloured in would signify which page you're on.
+with the first one being my idea for a homepage, which has buttons on the bottom for all of them to navigate between tabs. and on the homepage, there will be buttons like return book and lend book and I might add some others. on the books page, the books would either be organized by type, alphabetical, or by issued school number. and the last image is of the people who lend books, it would be organized by year level and would either have their names or a picture of them and their names. the one not coloured in would signify which page you're on.
 
 ### Date _29/08/2022_
 this is what the GUI looks like at current.
